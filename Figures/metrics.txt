@@ -1,0 +1,11 @@
+Gradient Boosting Regressor Metrics:
+bt_target - MAE: 2.7655, MSE: 15.7076, RMSE: 3.9633, PCC: 0.8147
+bz_target - MAE: 3.2454, MSE: 18.3190, RMSE: 4.2801, PCC: 0.6786
+
+Random Forest Regressor Metrics:
+bt_target - MAE: 2.8071, MSE: 16.2710, RMSE: 4.0337, PCC: 0.8107
+bz_target - MAE: 3.1439, MSE: 19.4903, RMSE: 4.4148, PCC: 0.6692
+
+Linear Regression Metrics:
+bt_target - MAE: 2.9319, MSE: 18.0793, RMSE: 4.2520, PCC: 0.7844
+bz_target - MAE: 3.3451, MSE: 20.6569, RMSE: 4.5450, PCC: 0.6266
